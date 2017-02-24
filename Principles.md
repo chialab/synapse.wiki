@@ -6,7 +6,7 @@ Synapse base classes are:
 * Controller
 * Model
 * Component
-* [Router](#Router)
+* [Router](#router)
 * Plugin
 
 ## Router
