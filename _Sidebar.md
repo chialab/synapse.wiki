@@ -1,5 +1,10 @@
-* [Home](home)
-* [Principles](principles)
+* [**Home**](home)
+* [**Principles**](principles)
+     
+    **Classes**
+  * [App](principles#app)
+  * [Factory](principles#factory)
   * [Router](principles#router)
-* [Life Cycle](life-cycle)
-* [Routing](routing)
+
+* [**Life Cycle**](life-cycle)
+* [**Routing**](routing)
