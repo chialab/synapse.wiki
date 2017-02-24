@@ -1,4 +1,5 @@
 * [Home](home)
 * [Principles](principles)
+  * [Router](principles#router)
 * [Life Cycle](life-cycle)
 * [Routing](routing)
