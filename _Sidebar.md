@@ -2,11 +2,23 @@
 
 * [**Home**](home)
 * [**Principles**](principles)
-     
-    **Classes**
+
+  **Concepts**
+  * Classes and Modules
+  * Class initialization
+  * Dependencies injection
+  * Mixins
+  * Declarative over Imperative
+  * DNA
+
+  **Classes**
   * [App](principles#app)
   * [Factory](principles#factory)
+  * [Controller](principles#controller)
+  * [Model](principles#model)
+  * [Component](principles#component)
   * [Router](principles#router)
+  * [Plugin](principles#plugin)
 
 * [**Life Cycle**](life-cycle)
 * [**Routing**](routing)
