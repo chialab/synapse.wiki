@@ -2,4 +2,4 @@
 
 Just another micro MVC framework for Web Apps.
 
-* [Life Cycle](App-life-cycle)
+* [Life Cycle](life-cycle)
