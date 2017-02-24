@@ -1,4 +1,4 @@
-![Life Cycle](./assets/synapse-life-cycle.svg)
+![Life Cycle](https://raw.githubusercontent.com/wiki/Chialab/synapse/assets/synapse-life-cycle.png)
 
 ---
 
