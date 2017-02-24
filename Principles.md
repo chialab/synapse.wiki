@@ -3,7 +3,7 @@ Synapse is a javascript framework which aims to develop web application using [D
 Core concepts:
 * ES6 Classes and Modules
 * Class initialization
-* DI
+* Dependencies Injection
 * Mixins
 * Declarative over Imperative
 * DNA
