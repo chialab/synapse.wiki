@@ -1,3 +1,3 @@
-* [Home](Home)
-* [Principles](Principles)
-* [Life Cycle](Lyfe-Cycle)
+* [Home](home)
+* [Principles](principles)
+* [Life Cycle](life-cycle)
