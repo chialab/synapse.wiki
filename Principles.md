@@ -31,3 +31,5 @@ The Factory class creates singletons that can be easily injected in (and shared 
 The Router class is the base of an App construction, because it rules the navigation, which is a key part in an MVC application. It is used to define navigation rules using the express syntax and it has a bunch of configuration options for node or browser use.
 
 By default, Synapse will use the [chialab-router](https://www.npmjs.com/package/chialab-router), but any other Router class (with the same interface) can be defined.
+
+See the [Routing](routing) section for more info.
