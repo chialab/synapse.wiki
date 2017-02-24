@@ -8,3 +8,7 @@
 
 * [**Life Cycle**](life-cycle)
 * [**Routing**](routing)
+* **Setup a Controller**
+* **Define a Factory**
+* **Handle remote and local data**
+* **Define a Plugin**
