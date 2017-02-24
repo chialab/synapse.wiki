@@ -2,6 +2,12 @@
 
 Just another micro MVC framework for Web Apps.
 
-* [Principles](principles)
-* [Life Cycle](life-cycle)
-* [Routing](routing)
+* [**Principles**](principles)
+     
+    **Classes**
+  * [App](principles#app)
+  * [Factory](principles#factory)
+  * [Router](principles#router)
+
+* [**Life Cycle**](life-cycle)
+* [**Routing**](routing)
