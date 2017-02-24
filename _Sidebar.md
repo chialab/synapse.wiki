@@ -20,6 +20,7 @@
   * [Router](principles#router)
   * [Plugin](principles#plugin)
 
+* **Getting started**
 * [**Life Cycle**](life-cycle)
 * [**Routing**](routing)
 * **Setup a Controller**
