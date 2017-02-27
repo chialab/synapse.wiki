@@ -2,10 +2,9 @@
 * [**Principles**](principles)
 
   **Concepts**
-  * Classes and Modules
+  * [Classes, Modules and Mixins](Classes,-Modules-and-Mixins)
   * Class initialization
   * Dependencies injection
-  * Mixins
   * Declarative over Imperative
   * DNA
 
