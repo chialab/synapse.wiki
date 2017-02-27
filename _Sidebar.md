@@ -1,5 +1,3 @@
-![Logo](https://github.com/Chialab/synapse/blob/master/docs/logo.png)
-
 * [**Home**](home)
 * [**Principles**](principles)
 
