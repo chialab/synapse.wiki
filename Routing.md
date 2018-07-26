@@ -1,5 +1,9 @@
 Every application have its own [Router](https://github.com/chialab/router-js) instance, which can optionally bound with the browser address bar in order to handle user navigation.
 
+## Configuration
+
+### Router options
+
 The configuration object of the Router can be returned by the `routerOptions` getter of the application class. The following options are available:
 
 | **Option** | **Type** | **Default** | **Description** |
@@ -10,7 +14,14 @@ The configuration object of the Router can be returned by the `routerOptions` ge
 | triggerHashChange | `boolean` | `true` | Should trigger a new state if only hash has been changed. |
 | parser | `Parser` | `Express` | The parser to use for route rules. By default, it uses the [Express-style](http://expressjs.com/en/guide/routing.html).  |
 
-### Usage example
+### Route rules
+Rules can be defined in order to bind a specific url portion to a [Controller](Controller), a [Page](Page) or a class method, using the `routeRules` getter.
+
+When a rule is bound with a Controller constructor (or a Page), a new instance of the Controller is created for every navigation which match with the rule. Then, the current navigation is resolved using the `exec` method of the Controller. Otherwise, a custom method to use can be specified.
+
+The resolution method will receive URL parameters as arguments. For example, when `/post/123` matches the rule `/posts/:id`, the method will receive `123` as first argument.
+
+## Usage example
 ```js
 import { App } from '@chialab/synapse';
 import { PostsController } from './controllers/posts.js';
@@ -20,30 +31,29 @@ export default class BlogApp extends App {
 
     get routerOptions() {
         return {
-            // the base routing url (can be `#` for browser with no History API support).
-            base: '',
-            // the navigation should be bound with the browser address bar.
+            // the whole url pathname will be used for navigation
+            base: '/',
+            // the navigation should be bound with the browser address bar
             bind: true,
-            // hash changes should trigger custom event and not a full navigation statement.
-            triggerHashChange: true,
+            // hash changes should trigger custom event and not a full navigation statement
+            triggerHashChange: false,
         };
     }
 
     get routerRules() {
         return {
-            // the resolution of a route url can be an array with
-            // 0 - the controller constructor
-            // 1 - the controller method to use (`exec` is default)
+            // use the PostController's `create` method to resolve the navigation
             '/posts/create': [PostsController, 'create'],
+            // The `getById` will receive the post id as argument
             '/posts/:postid': [PostsController, 'getById'],
             // automatically bind the rule with Controller's `exec` method.
             '/post': PostsController,
-            // bind the rule with an app's method
-            '*': 'redirect',
+            // bind all other match with an app's method
+            '*': 'home',
         };
     }
 
-    redirect() {
+    home() {
         // trigger a route navigation
         return this.navigate('/posts');
     }
