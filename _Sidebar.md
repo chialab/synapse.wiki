@@ -8,14 +8,13 @@
   * Declarative over Imperative
   * DNA
 
-  **Classes**
-  * [App](principles#app)
-  * [Factory](principles#factory)
-  * [Controller](principles#controller)
-  * [Model](principles#model)
-  * [Component](principles#component)
-  * [Router](principles#router)
-  * [Plugin](principles#plugin)
+* [**Classes**]
+  * [App](App)
+  * [Factory](Factory)
+  * [Controller](Controller)
+  * [Model](Model)
+  * [Component](Component)
+  * [Plugin](Plugin)
 
 * **Getting started**
 * [**Life Cycle**](life-cycle)
