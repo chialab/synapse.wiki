@@ -1,9 +1,21 @@
+Every application have its own [Router](https://github.com/chialab/router-js) instance, which can optionally bound with the browser address bar in order to handle user navigation.
+
+The configuration object of the Router can be returned by the `routerOptions` getter of the application class. The following options are available:
+
+| **Option** | **Type** | **Default** | **Description** |
+| --- | --- | --- | --- |
+| base | `string` | `"/"` | The base pathname for the router. Navigation events are triggered starting from the `https://localhost/{base}/` route. |
+| dispatch | `boolean` | `true` | Should trigger initial state. |
+| bind | `boolean` | `true` | Should bind to the global `window.history` object. |
+| triggerHashChange | `boolean` | `true` | Should trigger a new state if only hash has been changed. |
+| parser | `Parser` | `Express` | The parser to use for route rules. By default, it uses the [Express-style](http://expressjs.com/en/guide/routing.html).  |
+
 ### Usage example
 ```js
 import { App } from '@chialab/synapse';
 import { PostsController } from './controllers/posts.js';
 
-export class SampleApp extends App {
+export default class BlogApp extends App {
     ...
 
     get routerOptions() {
