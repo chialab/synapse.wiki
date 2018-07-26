@@ -77,4 +77,4 @@ export default class BlogApp extends App {
 
 ## Programmatically usage
 
-TODO
+The router instance is accessibile through the `router` property of the app instance. It can be used to use router's private methods, to stop and restart the navigation listeners or to dynamically add and remove route rules. Please refer to the [Router documentation](https://github.com/Chialab/router-js/wiki).
