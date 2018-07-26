@@ -25,6 +25,9 @@ If something goes bad during the routing cycle (for example, a `Promise` rejecte
 
 When the Url does not match any rule, the application `notFound` method is automatically executed. In order to prevent this behaviour, just add a route rule for `"*"` at the end of the `routeRules` object, in order to intercept all routes which does not match with the previous rules.
 
+Here is a drawing of the routing cycle:
+![Routing cycle](https://docs.google.com/drawings/d/e/2PACX-1vT7J7PJOqoN3QYIn3JcztjaHwruXIxbU7pDVy-brhr7eGTv9CSGAd39EURke8dUP83Yd3YMXs2FB3rE/pub?w=960&h=1237)
+
 **⚠️ Order is important! ⚠️**
 
 As the specificity of the rules can not be determined, the rules order will be used by the Router, starting from the first item of the rules until the latest.
@@ -78,9 +81,6 @@ export default class BlogApp extends App {
 * [`refresh`](./App#refresh) Refresh the application state (does not refresh the browser state)
 * [`backState`](./App#backState) Step back a state in the navigation history
 * [`forwardState`](./App#forwardState) Step forward a state in the navigation history
-
-Here is a drawing of the routing cycle:
-![Routing cycle](https://docs.google.com/drawings/d/e/2PACX-1vT7J7PJOqoN3QYIn3JcztjaHwruXIxbU7pDVy-brhr7eGTv9CSGAd39EURke8dUP83Yd3YMXs2FB3rE/pub?w=960&h=1237)
 
 ## Programmatically usage
 
