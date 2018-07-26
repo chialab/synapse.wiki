@@ -65,3 +65,16 @@ export default class BlogApp extends App {
     ...
 }
 ```
+
+## Application methods
+
+* [`beforeRoute`](./App#beforeRoute) Executed before the Controller `exec` method. It can manipulate URL parameters
+* [`afterRoute`](./App#afterRoute) Executed after the Controller resolution
+* [`navigate`](./App#navigate) Trigger a navigation
+* [`refresh`](./App#refresh) Refresh the application state (does not refresh the browser state)
+* [`backState`](./App#backState) Step back a state in the navigation history
+* [`forwardState`](./App#forwardState) Step forward a state in the navigation history
+
+## Programmatically usage
+
+TODO
