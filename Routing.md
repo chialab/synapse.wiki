@@ -21,6 +21,10 @@ When a rule is bound with a Controller constructor (or a Page), a new instance o
 
 The resolution method will receive URL parameters as arguments. For example, when `/post/123` matches the rule `/posts/:id`, the method will receive `123` as first argument.
 
+**⚠️ Order is important! ⚠️**
+
+As the specificity of the rules can not be determined, the rules order will be used by the Router, starting from the first item of the rules until the latest.
+
 ## Usage example
 ```js
 import { App } from '@chialab/synapse';
