@@ -1,14 +1,12 @@
 * [**Home**](home)
 * [**Principles**](principles)
-
-  **Concepts**
   * [Classes, Modules and Mixins](Classes,-Modules-and-Mixins)
   * Class initialization
   * Dependencies injection
   * Declarative over Imperative
   * DNA
 
-* [**Classes**]
+* **Classes**
   * [App](App)
   * [Factory](Factory)
   * [Controller](Controller)
