@@ -1,4 +1,3 @@
-* [**Home**](home)
 * **Principles**
   * [Classes, Modules and Mixins](Classes,-Modules-and-Mixins)
   * Class initialization
