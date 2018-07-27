@@ -1,5 +1,5 @@
 * [**Home**](home)
-* [**Principles**](principles)
+* **Principles**
   * [Classes, Modules and Mixins](Classes,-Modules-and-Mixins)
   * Class initialization
   * Dependencies injection
