@@ -18,4 +18,3 @@
 * [**Life Cycle**](life-cycle)
 * [**Routing**](routing)
 * **Handle remote and local data**
-* **Define a Plugin**
