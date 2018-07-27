@@ -11,10 +11,10 @@
   * [Factory](Factory)
   * [Controller](Controller)
   * [Model](Model)
+  * [Collection](Collection)
   * [Component](Component)
   * [Plugin](Plugin)
 
 * **Getting started**
-* [**Life Cycle**](life-cycle)
 * [**Routing**](routing)
 * **Handle remote and local data**
