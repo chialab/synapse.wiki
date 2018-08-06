@@ -1,1 +1,1 @@
-TODO
+In this section we will build our first Synapse application!
