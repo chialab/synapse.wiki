@@ -14,6 +14,6 @@
   * [Component](Component)
   * [Plugin](Plugin)
 
-* **Getting started**(getting-started)
+* [**Getting started**](getting-started)
 * [**Routing**](routing)
 * **Handle remote and local data**
