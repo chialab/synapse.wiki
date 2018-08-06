@@ -1,3 +1,4 @@
+* [**Getting started**](getting-started)
 * **Principles**
   * [Classes, Modules and Mixins](Classes,-Modules-and-Mixins)
   * Class initialization
@@ -14,6 +15,5 @@
   * [Component](Component)
   * [Plugin](Plugin)
 
-* [**Getting started**](getting-started)
 * [**Routing**](routing)
 * **Handle remote and local data**
