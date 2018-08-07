@@ -10,7 +10,7 @@ npm init -y
 npm install @chialab/synapse
 ```
 
-We need a way to build our app and to serve it. To keep this example simple, we recommend to install `rna` cli tool (https://github.com/Chialab/rna-cli). It is possible to build and run a `synapse` app with tools like `webpack` and `browser-sync`.
+We need a way to build our app and to serve it. To keep this example simple, we recommend to install `rna` cli tool (https://github.com/Chialab/rna-cli). Of course it is also possible to build and run a `synapse` app only with tools like `webpack` and `browser-sync`.
 
 Let's install rna-cli
 ```sh
