@@ -64,3 +64,30 @@ export default class MyFirstApp extends App {
 ```
 
 ## Our First Page
+
+Now we create our first pages and routes configuration to handle navigation.
+
+Let's start creating routes
+
+```sh
+mkdir src/config && touch src/config/routes.js
+```
+
+**routes.js**
+```js
+import HomePage from '../pages/home-page.js';
+import HelloWorldPage from '../pages/login-page.js';
+
+export default {
+    '/hello-world': HelloWorldPage,
+    '/': HomePage,
+};
+```
+
+And create the two pages we just imported on `routes.js`
+
+```sh
+mkdir src/pages
+touch src/pages/home-page.js
+touch src/pages/login-page.js
+```
