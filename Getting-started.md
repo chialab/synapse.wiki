@@ -1,16 +1,32 @@
 In this section we will build our first Synapse application!
 
-First of all, let's create a new Synapse project (hit 'ENTER' for every prompt after `npm init`):
+## Setup the project
+
+First of all, let's create a new Synapse project:
 
 ```sh
 mkdir synapse-sample && cd synapse-sample
-npm init
+npm init -y
 npm install @chialab/synapse
 ```
 
+We need a way to build our app and to serve it. To keep this example simple, we recommend to install `rna` cli tool (https://github.com/Chialab/rna-cli). It is possible to build and run a `synapse` app with tools like `webpack` and `browser-sync`.
 
+Let's install rna-cli
+```sh
+npm install -g @chialab/rna-cli
+```
 
-And create our entry point
+And add the following script to our `package.json`
+```json
+  "scripts": {
+    "start": "rna install + build + serve public/"
+  },
+```
+
+## Setup the app
+
+Now we can create our app entry point
 ```sh
 touch index.js
 ```
@@ -45,5 +61,6 @@ export default class MyFirstApp extends App {
         </div>;
     }
 }
-
 ```
+
+## Our First Page
