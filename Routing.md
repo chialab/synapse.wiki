@@ -51,7 +51,7 @@ export default class BlogApp extends App {
         };
     }
 
-    get routerRules() {
+    get routeRules() {
         return {
             // use the PostController's `create` method to resolve the navigation
             '/posts/create': [PostsController, 'create'],
