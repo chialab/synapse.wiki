@@ -10,7 +10,8 @@ npm init -y
 npm install @chialab/synapse
 ```
 
-We need a way to build our app and to serve it. To keep this example simple, we recommend to install `rna` cli tool (https://github.com/Chialab/rna-cli). Of course it is also possible to build and run a `synapse` app only with tools like `webpack` and `browser-sync`. `rna-cli` uses this tools: we created a cli that make run such commands (and more!) easy and fast, with zero configuration.
+We need a way to build our app and to serve it. 
+To keep this example simple, we recommend to install `rna` cli tool (https://github.com/Chialab/rna-cli). Of course it is also possible to build and run a `synapse` app only with tools like `webpack` and `browser-sync`. `rna-cli` uses such tools. We created our cli that make run such commands (and more!) easy and fast, with zero configuration.
 
 Let's install rna-cli
 ```sh
@@ -60,12 +61,6 @@ import ROUTES from 'config/routes.js';
 
 export default class MyFirstApp extends App {
     
-    get routeOptions() {
-        return {
-            base: '',
-        };
-    }
-
     get routeRules() {
         return ROUTES;
     }
@@ -80,14 +75,14 @@ export default class MyFirstApp extends App {
 }
 ```
 
-Run the app and navigate to `http://localhost:3000` to see it up!  
+Run the app and navigate to `http://localhost:3000` to see it running  
 ```sh
 rna start
 ```
 
 ## Our First Page
 
-Now we create our first pages and routes configuration to handle navigation.
+Now we can create our first pages and routes configuration to handle navigation.
 
 Let's start creating routes
 
