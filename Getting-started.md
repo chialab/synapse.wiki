@@ -60,7 +60,6 @@ import ROUTES from 'config/routes.js';
 
 export default class MyFirstApp extends App {
     
-   // see Router section in the documentation for further details
     get routeOptions() {
         return {
             base: '',
@@ -99,11 +98,11 @@ mkdir config && touch config/routes.js
 **routes.js**
 ```js
 import HomePage from '../pages/home-page.js';
-import HelloWorldPage from '../pages/login-page.js';
+import LoginPage from '../pages/login-page.js';
 
 export default {
-    '/hello-world': HelloWorldPage,
-    '/': HomePage,
+    '/hello-world': HomePage,
+    '/': LoginPage,
 };
 ```
 
@@ -117,12 +116,26 @@ touch pages/login-page.js
 **home-page.js**
 ```js
 import { PageViewComponent } from '@chialab/synapse';
-import { define } from '@dnajs/idom';
 
 export default class HomePage extends PageViewComponent {
 
     get template() {
-        return <div> this is the home page </div>;
+        return <div> HOME PAGE </div>;
     }
 }
 ```
+
+**login-page.js**
+```js
+import { PageViewComponent } from '@chialab/synapse';
+
+export default class LoginPage extends PageViewComponent {
+
+    get template() {
+        return <div> LOGIN PAGE </div>;
+    }
+}
+
+Now if you navigate to `http://localhost:3000` you will see the LoginPage as expected, while navigating to `http://localhost:3000/hello-world` shows the HomePage. 
+
+Our first synapse application is up with a first routing system and web pages! The next step could be learning more about [routing in synapse](https://github.com/Chialab/synapse/wiki/routing).
