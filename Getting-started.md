@@ -130,6 +130,7 @@ export default class LoginPage extends PageViewComponent {
         return <div> LOGIN PAGE </div>;
     }
 }
+```
 
 Now if you navigate to `http://localhost:3000` you will see the LoginPage as expected, while navigating to `http://localhost:3000/hello-world` shows the HomePage. 
 
