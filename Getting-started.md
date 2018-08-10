@@ -56,14 +56,19 @@ And our main application:
 ```js
 import { App } from '@chialab/synapse';
 import { IDOM } from '@dnajs/idom';
+import ROUTES from 'config/routes.js';
 
 export default class MyFirstApp extends App {
     
-    // see Router section in Documentation for further details
+   // see Router section in the documentation for further details
     get routeOptions() {
         return {
             base: '',
         };
+    }
+
+    get routeRules() {
+        return ROUTES;
     }
 
     // we render a static footer and a dynamic navigation div based on current location
@@ -88,7 +93,7 @@ Now we create our first pages and routes configuration to handle navigation.
 Let's start creating routes
 
 ```sh
-mkdir src/config && touch src/config/routes.js
+mkdir config && touch config/routes.js
 ```
 
 **routes.js**
@@ -105,9 +110,19 @@ export default {
 And create the two pages we just imported on `routes.js`
 
 ```sh
-mkdir src/pages
-touch src/pages/home-page.js
-touch src/pages/login-page.js
+mkdir pages
+touch pages/home-page.js
+touch pages/login-page.js
 ```
+**home-page.js**
+```js
+import { PageViewComponent } from '@chialab/synapse';
+import { define } from '@dnajs/idom';
 
-TODO
+export default class HomePage extends PageViewComponent {
+
+    get template() {
+        return <div> this is the home page </div>;
+    }
+}
+```
