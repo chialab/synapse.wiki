@@ -29,6 +29,7 @@ And add the following script to our `package.json`
 Now we can create our app entry point
 ```sh
 touch index.js
+touch app.js
 ```
 
 **index.js**
