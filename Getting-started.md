@@ -20,16 +20,28 @@ npm install -g @chialab/rna-cli
 And add the following script to our `package.json`
 ```json
   "scripts": {
-    "start": "rna install + build + serve public/"
+    "start": "rna install + build --output public/index.js + serve public/ --watch"
   },
 ```
 
 ## Setup the app
 
-Now we can create our app entry point
+Now we can create our app base files
 ```sh
+mkdir public && touch public/index.html
 touch index.js
 touch app.js
+```
+**public/index.html**
+```html
+<!DOCTYPE html>
+<html>
+    <body>
+        <div id="twitter-sample"></div>
+        <script src="index.js"></script>
+    </body>
+</html>
+
 ```
 
 **index.js**
@@ -62,6 +74,11 @@ export default class MyFirstApp extends App {
         </div>;
     }
 }
+```
+
+Run the app and navigate to `http://localhost:3000` to see it up!  
+```sh
+rna start
 ```
 
 ## Our First Page
